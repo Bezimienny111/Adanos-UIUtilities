@@ -6,6 +6,8 @@
 
 [**← Wróć do centrum pobierania**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#polski)
 
+[**🐞 Zgłoś błąd na Discordzie**](https://discord.gg/hP2g4MQS5T) · Podaj nazwę wtyczki i numery wersji gry, Core oraz wtyczki. Opisz, jak odtworzyć problem.
+
 W **F6** kliknij **Auto**, **PL** lub **EN** w nagłówku dowolnej zakładki. Core 0.1.21 od razu zmieni język wtyczek i zapisze wybór w `AdanosCore.ini`. Tryb Auto korzysta z języka tekstów gry.
 
 UIUtilities pokazuje na ekranie aktualne i maksymalne zdrowie, wytrzymałość oraz manę bohatera. Na górnym pasku wskazanej postaci pokazuje także jej bieżące i maksymalne HP. Liczby mają jasny kolor i ciemny obrys, np. **237 / 300**. Do działania wystarczy Adanos 1.3.1 (1e5bb572) x64, Core 0.1.16 z obsługiwanym ReShade oraz Microsoft Visual C++ 2015–2022 x64. Wtyczka działa samodzielnie obok Core, także bez ExperienceBar, Locatora i indeksu świata.
@@ -40,6 +42,8 @@ MSVC 2022 x64, Windows SDK i SDK z Adanos Core 0.1.21. W PowerShell uruchom `.\b
 ## English
 
 [**← Back to the download center**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#english)
+
+[**🐞 Report a bug on Discord**](https://discord.gg/hP2g4MQS5T) · Include your Adanos and Core versions, the plugin name and version, and steps to reproduce the issue.
 
 Close the game. Install [Adanos Core 0.1.23](https://github.com/Bezimienny111/Adanos-Core) with compatible ReShade on Adanos 1.3.1 (1e5bb572), Windows x64. Keep any existing ReShade files. Place `AdanosPlugins/UIUtilities.dll` in the folder containing `adanos.exe` and start the game normally. F6 saves changes to `UIUtilities.ini` beside the executable.
 
