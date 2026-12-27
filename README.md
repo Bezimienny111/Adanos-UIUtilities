@@ -46,3 +46,9 @@ In **F6 → UI**, set health, stamina and mana to **Off**, **Inside** or **Above
 Enable **Target HP** to see current and maximum health on the selected NPC's bar. Switch targets and look away to check that the numbers update and disappear. Loading screens, pauses and plugin panels hide the readouts. VobLocator and ExperienceBar are optional.
 
 To disable the plugin, close the game and append `.off` to the DLL name. For a source build, place the Adanos-Core repository beside this project and run `.\build.ps1` with Visual Studio 2022 x64 C++ tools and the Windows SDK installed.
+
+## Licencja / License
+
+Własny kod projektu udostępniamy na [Mozilla Public License 2.0](https://github.com/Bezimienny111/Adanos-UIUtilities/blob/main/LICENSE). [Kod źródłowy](https://github.com/Bezimienny111/Adanos-UIUtilities) jest dostępny na GitHubie. Wybierz tag zgodny z numerem wydania.
+
+Original project code is licensed under the [Mozilla Public License 2.0](https://github.com/Bezimienny111/Adanos-UIUtilities/blob/main/LICENSE). Get the [source code](https://github.com/Bezimienny111/Adanos-UIUtilities) from the tag matching your release.

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 param([string]$Sdk="$PSScriptRoot\..\Adanos-Core\sdk")
 $ErrorActionPreference='Stop'
 $Sdk=(Resolve-Path -LiteralPath $Sdk).Path

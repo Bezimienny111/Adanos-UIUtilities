@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 #include "UIUtilities.h"
 #include <cassert>
 #include <cstdio>
